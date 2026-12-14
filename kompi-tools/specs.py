@@ -114,3 +114,55 @@ SPECS["verlengen"]=sp("2026-12-27","verlengen",False,None,[
  S("Kijk een keer per jaar wat er verlengt. Dan kun je nog bijsturen als het kan.",*card(("Eén keer per jaar kijken",60,"g"),("dan kun je bijsturen",60,"w"))),
  S("Kijk in de app wat er vast staat.",*card(("Kijk in de app",84,"g"),("wat er vast staat",60,"w"),shades=True)),
  ],"Wat verlengt er in januari vanzelf? Zet het op een rij, dan kun je bijsturen als het kan.","#vastelasten #geldtips #mijnbudgetkompas")
+
+# Week 53: 28 dec 2026 t/m 3 jan 2027 (akkoord Nathan 14 dec 2026, onderwerpen en tekst)
+SPECS["jaaroverzicht"]=sp("2026-12-28","jaaroverzicht",False,None,[
+ S("Slimme jij weet waar haar geld dit jaar heen ging.","split","Jaaroverzicht","weet waar het heen ging","","A","Even terugkijken",None),
+ S("Boodschappen, wonen, abonnementen.",*card(("Boodschappen",72,"w"),("Wonen",72,"w"),("Abonnementen",72,"g"))),
+ S("Jij die niets doet heeft alleen een vermoeden.","split","Jaaroverzicht","","heeft alleen een vermoeden","B",None,"Ik denk dat..."),
+ S("Slimme jij kiest één uitgavepost die ze in 2027 anders wil.","split","Jaaroverzicht","kiest één uitgavepost","","A","Deze ene",None),
+ S("Houd je uitgaven bij in de app, dan zie je het per onderdeel.",*card(("Houd het bij in de app",72,"g"),("en zie het per onderdeel",56,"w"),shades=True)),
+ ],"Waar ging jouw geld in 2026 heen? Kies één uitgavepost die je in 2027 anders wilt.","#budget #jaaroverzicht #geldtips #mijnbudgetkompas")
+SPECS["oudennieuw"]=sp("2026-12-29","oudennieuw",False,None,[
+ S("Slimme jij spreekt vooraf een bedrag af voor oudjaar.","split","Oud en nieuw","spreekt een bedrag af","","A","Dit is mijn bedrag",None),
+ S("Hapjes, drankjes, een avondje weg.",*card(("Hapjes",72,"w"),("Drankjes",72,"w"),("Een avondje weg",72,"g"))),
+ S("Jij die niets doet telt het pas na het feest op.","split","Oud en nieuw","","telt het pas later op","B",None,"Even optellen..."),
+ S("Is het bedrag op, dan is het op.",*card(("Is het bedrag op,",72,"w"),("dan is het op",84,"g"))),
+ S("Zo simpel mag het zijn.",*card(("Zo simpel",96,"g"),("mag het zijn",72,"w"),shades=True)),
+ ],"Oud en nieuw vieren? Spreek vooraf een bedrag af met jezelf.","#oudennieuw #budget #geldtips #mijnbudgetkompas")
+SPECS["zorg_laatste_dag"]=sp("2026-12-30","zorg_laatste_dag",True,"Reclame",[
+ S("Twee versies van jou, nog één dag voor 31 december.",*card(("Twee versies van jou",72,"w"),("nog één dag voor",56,"w"),("31 december",110,"g"))),
+ S("Slimme jij kijkt vandaag of haar zorgverzekering nog past.","split","Zorgverzekering","kijkt of het nog past","","A","Even kijken",None),
+ S("Jij die niets doet houdt dezelfde verzekering, zonder te kijken.","split","Zorgverzekering","","houdt dezelfde zonder te kijken","B",None,"Laat maar zo..."),
+ S("Opzeggen kan tot en met 31 december.",*card(("Opzeggen kan",72,"w"),("t/m 31 december",96,"g"))),
+ S("Wie dan zelf opzegt, heeft tot 1 februari om een nieuwe af te sluiten.",*card(("Zelf opgezegd?",64,"w"),("Nieuwe afsluiten kan",56,"w"),("tot 1 februari",96,"g"),sub="Bron: Rijksoverheid, dec 2026")),
+ S("Vergelijk bijvoorbeeld via onze partner Zorgkiezer.",*card(("Vergelijk bijvoorbeeld via",52,"w"),("partner Zorgkiezer",84,"g"),sub="Wat past, verschilt per persoon",shades=True)),
+ ],"Morgen is de laatste dag om je zorgverzekering op te zeggen. Wie zelf opzegt, heeft tot 1 februari om een nieuwe af te sluiten (bron: Rijksoverheid, dec 2026). Vergelijk bijvoorbeeld via onze partner Zorgkiezer. Wat past, verschilt per persoon.","#zorgverzekering #overstappen #geldtips #mijnbudgetkompas")
+SPECS["gelddoel"]=sp("2026-12-31","gelddoel",False,None,[
+ S("Slimme jij kiest één klein doel voor 2027.","split","Gelddoel 2027","kiest één klein doel","","A","Eén doel",None),
+ S("Bijvoorbeeld een potje voor een onverwachte rekening.",*card(("Bijvoorbeeld",56,"w"),("een potje voor een",64,"w"),("onverwachte rekening",72,"g"))),
+ S("Ze kiest een bedrag dat bij haar past.","split","Gelddoel 2027","kiest haar eigen bedrag","","A","Dit past bij mij",None),
+ S("Jij die niets doet neemt zich alleen voor om beter op te letten.","split","Gelddoel 2027","","wil alleen beter opletten","B",None,"Ik let wel op..."),
+ S("Een klein, duidelijk doel is makkelijker vol te houden.",*card(("Klein en duidelijk",84,"g"),("is makkelijker vol te houden",48,"w"),shades=True)),
+ ],"Wat is jouw ene gelddoel voor 2027? Houd het klein en duidelijk.","#gelddoel #sparen #geldtips #mijnbudgetkompas")
+SPECS["toeslagen"]=sp("2027-01-01","toeslagen",False,None,[
+ S("Slimme jij kijkt of haar geschatte inkomen nog klopt.","split","Toeslagen","checkt haar geschatte inkomen","","A","Klopt dit nog?",None),
+ S("Een toeslag is een voorschot, op basis van een schatting.",*card(("Een toeslag is",64,"w"),("een voorschot",96,"g"),("op basis van een schatting",48,"w"),sub="Bron: Belastingdienst")),
+ S("Jij die niets doet ziet het verschil pas later.","split","Toeslagen","","ziet het verschil pas later","B",None,"Komt wel goed..."),
+ S("Dan kun je moeten terugbetalen, of juist geld tegoed hebben.",*card(("Terugbetalen",72,"w"),("of juist",56,"w"),("geld tegoed",84,"g"))),
+ S("Verandert je inkomen? Geef het door via Mijn toeslagen.",*card(("Inkomen veranderd?",64,"w"),("Geef het door via",56,"w"),("Mijn toeslagen",84,"g"),shades=True)),
+ ],"Krijg je toeslag? Controleer of je geschatte inkomen voor 2027 klopt en geef wijzigingen door via Mijn toeslagen (bron: Belastingdienst).","#toeslagen #zorgtoeslag #geldtips #mijnbudgetkompas")
+SPECS["weekbedrag"]=sp("2027-01-02","weekbedrag",False,EX,[
+ S("Slimme jij verdeelt januari in weken.","split","Januari","verdeelt het in weken","","A","Per week bekijken",None),
+ S("Eerst haalt ze de vaste lasten eraf.",*card(("Eerst",72,"w"),("de vaste lasten eraf",72,"g"))),
+ S("Stel dat er 400 euro overblijft voor de hele maand.",*card(("400 euro over",96,"g"),("voor de hele maand",56,"w"),sub="Voorbeeld")),
+ S("Dat is ongeveer 90 euro per week.",*card(("≈ 90 euro",110,"g"),("per week",72,"w"),sub="Voorbeeld: 400 euro over 31 dagen")),
+ S("Jij die niets doet kijkt alleen naar het saldo.","split","Januari","","kijkt alleen naar het saldo","B",None,"Er staat nog wat..."),
+ ],"Maak januari overzichtelijk met een bedrag per week. Voorbeeld: 400 euro over is ongeveer 90 euro per week.","#januari #budget #geldtips #mijnbudgetkompas")
+SPECS["afschrijvingen"]=sp("2027-01-03","afschrijvingen",False,None,[
+ S("Slimme jij loopt de eerste afschrijvingen van het jaar na.","split","Afschrijvingen","loopt ze even na","","A","Eens kijken",None),
+ S("Klopt het bedrag? Weet ze nog waar het voor is?",*card(("Klopt het bedrag?",72,"w"),("Waar is het voor?",72,"g"))),
+ S("Premies en abonnementen kunnen in januari anders zijn.",*card(("Premies en abonnementen",52,"w"),("kunnen in januari",56,"w"),("anders zijn",96,"g"))),
+ S("Jij die niets doet kijkt er niet naar.","split","Afschrijvingen","","kijkt er niet naar","B",None,"Gaat vanzelf..."),
+ S("Kijk in de app wat er vast staat.",*card(("Kijk in de app",84,"g"),("wat er vast staat",60,"w"),shades=True)),
+ ],"Nieuwe maand, nieuwe bedragen? Loop je eerste afschrijvingen van 2027 even na.","#vastelasten #budget #geldtips #mijnbudgetkompas")
