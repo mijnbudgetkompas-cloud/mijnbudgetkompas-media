@@ -199,4 +199,5 @@ def make(n):
     ts=[0.05,s1*.8,s1+1.9,D-.3]
     for k,t in enumerate(ts): subprocess.run(["ffmpeg","-v","error","-y","-ss",str(t),"-i",out,"-frames:v","1","-vf","scale=270:-1",f"g_{n}_{k}.png"],check=True)
     print(n,D,[round(a,1) for a,_ in segs])
-for n in (sys.argv[1:] or V): make(n)
+if __name__ == "__main__":
+    for n in (sys.argv[1:] or V): make(n)
